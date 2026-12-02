@@ -1,7 +1,7 @@
 {
   "source": "lau-mail-robot",
   "version": 1,
-  "generatedAt": "2026-12-02T09:58:50+00:00",
+  "generatedAt": "2026-12-02T12:58:38+00:00",
   "items": [
     {
       "kind": "event",
@@ -55,6 +55,19 @@
       "body": "Dear Library Patrons,\n\nPlease find below the updated library schedule for the period December 4, 2026 to January 6, 2027:\n\nDATE\n\nDAYS\n\nRiyad Nassar Library (RNL)\n\nJoseph G. Jabbra Library (JGJL)\n\nHealth Sciences Library (HSL)\n\nDec. 4 – Dec. 16\n\nMonday-Friday\n\nSaturday\n\nSunday\n\n7:30 AM – 12:00 Midnight\n\n7:30 AM – 9:00 PM\n\n9:00 AM – 9:00 PM\n\n7:30 AM – 12:00 Midnight\n\n7:30 AM – 9:00 PM\n\n9:00 AM – 9:00 PM\n\n8:00 AM – 4:30 PM\n\nCLOSED\n\nCLOSED\n\nDec. 17 – Dec. 18\n\nThursday – Friday\n\n7:30 AM - 8:00 PM\n\n7:30 AM - 9:00 PM\n\n8:00 AM – 4:30 PM\n\nDec. 19 – Dec. 23\n\nMonday – Friday\n\nSaturday & Sunday\n\n8:00 AM – 4:30 PM\n\nCLOSED\n\n8:00 AM – 4:30 PM\n\nCLOSED\n\n8:00 AM – 4:30 PM\n\nCLOSED\n\nDec. 24 – Jan. 6\n\nCLOSED\n\nCLOSED\n\nCLOSED\n\nCLOSED\n\nAs a kind reminder, please note the following library rules and regulations:\n\n- Smoking or Vaping is not permitted in the library.\n\n- Using personal belongings to reserve a space is not permitted. Unattended items will be collected by library staff and moved to the front desk.\n\n- Do not leave your belongings unattended at any time. The library is not responsible for any lost or stolen items.\n-\n L ibrary privileges may be revoked for guideline violations, disruptive behavior, or activities detrimental to the library or its users.\n\nFor assistance, visit the Access Services desk or contact us:\n\n- WhatsApp: +961 71 500 636\n- Phone: +961 9 547 262",
       "blurb": "Please find below the updated library schedule for the period December 4, 2026 to January 6, 2027: DATE DAYS Riyad Nassar Library (RNL) Joseph G.",
       "id": "n10d4f6a2d0"
+    },
+    {
+      "kind": "notice",
+      "org": "School of Arts & Sciences",
+      "title": "Under the Christmas Stars",
+      "body": "Reminder…\n\nTickets are available at Antoine Ticketing:\n\nOffice of the Dean\n\nSchool of Arts & Sciences\n\nOffice:  +961 1 786456\n ext. 1105/2333\n\nBeirut   |   Byblos   |   New\n York\n\nf\n\nin\n\nx\n\nig",
+      "expires": "2026-12-23",
+      "mailDate": "2026-12-02",
+      "link": {
+        "label": "More details",
+        "url": "http://sas.lau.edu.lb/?utm_source=lau_email&utm_medium=email&utm_campaign=EmailSig2018"
+      },
+      "id": "ndf541b9d70"
     },
     {
       "kind": "notice",
@@ -159,19 +172,6 @@
         "url": "http://sas.lau.edu.lb/?utm_source=lau_email&utm_medium=email&utm_campaign=EmailSig2018"
       },
       "id": "nda0911ffdc"
-    },
-    {
-      "kind": "notice",
-      "org": "School of Arts & Sciences",
-      "title": "Under the Christmas Stars",
-      "body": "Tickets are available at Antoine Ticketing:\n\nOffice of the Dean\n\nSchool of Arts & Sciences\n\nOffice:  +961 1 786456\n ext. 1105/2333\n\nBeirut   |   Byblos   |   New\n York\n\nf\n\nin\n\nx\n\nig",
-      "expires": "2026-12-10",
-      "mailDate": "2026-11-19",
-      "link": {
-        "label": "More details",
-        "url": "http://sas.lau.edu.lb/?utm_source=lau_email&utm_medium=email&utm_campaign=EmailSig2018"
-      },
-      "id": "nf0704ee046"
     },
     {
       "kind": "notice",

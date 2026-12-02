@@ -1,7 +1,7 @@
 {
   "source": "lau-mail-robot",
   "version": 1,
-  "generatedAt": "2026-12-02T06:58:40+00:00",
+  "generatedAt": "2026-12-02T09:58:50+00:00",
   "items": [
     {
       "kind": "event",
@@ -23,6 +23,15 @@
       "time": "1:00–2:00 PM",
       "body": "Reminder:\nToday, December 2, from 1:00 to 2:00 p.m. , join us for the SOE seminar\n*The Future of Work* at the Chagoury Medical Auditorium, Byblos Campus.\n\nWe look forward to seeing you all there!\n\nGreetings,\n\nAs part of the SOE seminar series, the School of Engineering is pleased to invite you to the semester entitled “ The Future of Work:\n Exploring how Artificial Intelligence, Agentic AI, and workflow automation are reshaping the way organizations operate ”.\n\nThe seminar details are as follows:\n\n🎤\nLead Speaker: Mr. Charbel Akkad, Partner & Principal Consultant Interphase\n\n      Speakers: Mr. Mohamad Abdul Hadi, Senior Software Engineer Interphase\n\n                        Mr. Mohamad Saad, Senior Software Engineer Interphase\n\n                        Ms. Nourhane Jundi, Senior Software Engineer Interphase\n\n📄\nTitle: The Future of Work: Exploring how Artificial Intelligence, Agentic AI, and workflow automation are reshaping the way organizations operate\n\n📅\nDate: Wednesday, December 2, 2026\n\n🕒\nTime: 01:00 p.m. – 02:00 p.m.\n\n📍\nPlace: Chagoury Medical Auditorium, Byblos Campus\n\nThe seminar will cover:\n\n- The evolution from traditional automation to AI-powered and agentic workflows.\n- Practical applications of AI in business operations and digital transformation.\n- The technologies and approaches behind intelligent workflow automation.\n- Real-world use cases and demonstrations through Populus, Interphase's AI-powered business transformation platform.\n- Emerging opportunities and industry-relevant skills for engineering students.\n\nWe look forward to seeing you all there!\n\nAbstract:\n\nArtificial Intelligence is rapidly evolving beyond traditional analytical applications, becoming an active component of how organizations manage processes, make decisions, and execute everyday operations. This seminar explores\n the convergence of Artificial Intelligence, workflow automation, and emerging Agentic AI technologies, highlighting how these innovations are transforming traditional business operations into intelligent, adaptive, and increasingly autonomous processes.\n\nDrawing on Interphase's experience in developing and implementing digital transformation solutions, the session will bridge theoretical concepts with practical industry applications. Participants will discover how AI capabilities\n can be integrated into business workflows, how intelligent automation can improve operational efficiency, and how organizations are moving toward more connected and data-driven operating models. The seminar will also feature practical demonstrations and real-world\n use cases powered by Populus, Interphase's AI business transformation platform, illustrating how modern technologies can be applied to solve operational challenges.\n\nBeyond the technology itself, the session will highlight emerging opportunities for engineering students, the evolving skills required in an AI-driven industry, and the importance of connecting academic knowledge with practical\n innovation.\n\nAbout the Speaker:\n\nCharbel Akkad is a Partner and Principal Consultant at Interphase, a technology and consulting company specializing in digital transformation, business process automation, and AI-powered solutions. With over seven years of\n experience in the ICT and digital transformation sector, Charbel has contributed to technology-driven projects across Lebanon and the GCC, working with public and private sector organizations to improve operational efficiency and accelerate digital transformation.\n",
       "id": "neecfe2c72c"
+    },
+    {
+      "kind": "event",
+      "org": "School of Engineering",
+      "title": "Reminder – LOCATION CHANGE: School of Engineering Ventures Review 01 | Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "expires": "2026-12-03",
+      "mailDate": "2026-12-02",
+      "id": "n3f4fee3baa"
     },
     {
       "kind": "deadline",

@@ -1,7 +1,7 @@
 {
   "source": "lau-mail-robot",
   "version": 1,
-  "generatedAt": "2026-12-03T14:58:51+00:00",
+  "generatedAt": "2026-12-03T17:59:33+00:00",
   "items": [
     {
       "kind": "event",
@@ -45,6 +45,19 @@
       "body": "Dear Library Patrons,\n\nPlease find below the updated library schedule for the period December 4, 2026 to January 6, 2027:\n\nDATE\n\nDAYS\n\nRiyad Nassar Library (RNL)\n\nJoseph G. Jabbra Library (JGJL)\n\nHealth Sciences Library (HSL)\n\nDec. 4 – Dec. 16\n\nMonday-Friday\n\nSaturday\n\nSunday\n\n7:30 AM – 12:00 Midnight\n\n7:30 AM – 9:00 PM\n\n9:00 AM – 9:00 PM\n\n7:30 AM – 12:00 Midnight\n\n7:30 AM – 9:00 PM\n\n9:00 AM – 9:00 PM\n\n8:00 AM – 4:30 PM\n\nCLOSED\n\nCLOSED\n\nDec. 17 – Dec. 18\n\nThursday – Friday\n\n7:30 AM - 8:00 PM\n\n7:30 AM - 9:00 PM\n\n8:00 AM – 4:30 PM\n\nDec. 19 – Dec. 23\n\nMonday – Friday\n\nSaturday & Sunday\n\n8:00 AM – 4:30 PM\n\nCLOSED\n\n8:00 AM – 4:30 PM\n\nCLOSED\n\n8:00 AM – 4:30 PM\n\nCLOSED\n\nDec. 24 – Jan. 6\n\nCLOSED\n\nCLOSED\n\nCLOSED\n\nCLOSED\n\nAs a kind reminder, please note the following library rules and regulations:\n\n- Smoking or Vaping is not permitted in the library.\n\n- Using personal belongings to reserve a space is not permitted. Unattended items will be collected by library staff and moved to the front desk.\n\n- Do not leave your belongings unattended at any time. The library is not responsible for any lost or stolen items.\n-\n L ibrary privileges may be revoked for guideline violations, disruptive behavior, or activities detrimental to the library or its users.\n\nFor assistance, visit the Access Services desk or contact us:\n\n- WhatsApp: +961 71 500 636\n- Phone: +961 9 547 262",
       "blurb": "Please find below the updated library schedule for the period December 4, 2026 to January 6, 2027: DATE DAYS Riyad Nassar Library (RNL) Joseph G.",
       "id": "n10d4f6a2d0"
+    },
+    {
+      "kind": "deadline",
+      "org": "Dean of Students",
+      "title": "Spring 2027 Bus Shuttle and Parking Registration",
+      "date": "2027-01-07",
+      "expires": "2027-01-08",
+      "mailDate": "2026-12-03",
+      "time": "8:30 AM–4:00 PM",
+      "place": "Logistics Office, Block A Building, Room 901. -",
+      "body": "Dear Students,\n\nRegistration for Spring 2027 bus shuttles and campus parking will open soon. Please review the details and deadlines below so you don’t miss anything.\n\nBus Shuttle Registration:\n\n- Registration Window: Opens January 7, 2027, at 10:00 AM and closes January 13, 2027, at 12:00 PM (noon).\n- How to Register: Visit\n  .\n- Fees: Bus Shuttle fees are shown on the registration page and will be added to your tuition and reflected on your statement of fees.\n\nCampus Parking (Underground G & Outdoor A and B):\n\n- Registration Opens: January 7, 2027, at 10:00 AM.\n- How to Register: Visit\n  .\n- Sticker Pick-Up Dates & Hours : January 7 – January 13, 2027, from 8:30 AM to 4:00 PM, Except for Thursday January 7,2027 Stickers pick up starts at 10:30 am to 4:00 PM.\n- Sticker Pick-Up Location: Logistics Office, Block A Building, Room 901.\n- What to Bring: A copy of your car insurance is required to pick up your parking sticker and access card.\n- Fees: Underground G parking fees are shown on the registration page and will be added to your tuition and listed on your statement of fees.\n\n            Outdoor Parking A and B are free of charge.\n\nNeed Help?\n\n- Shuttle Inquiries: shuttle.byblos@lau.edu.lb\n- Parking Inquiries: parking.byblos@lau.edu.lb\n- Phone: Ext. 2516 or Ext. 2094\n\nOn behalf of the Logistics Unit,\n\nRaed Mohsen, PhD\n\nJad Abdallah, PhD\n\nDeans of Students\n\nBeirut  |  Byblos  |  New\n York\n\nf\n\nin\n\nx\n\nig",
+      "blurb": "Registration for Spring 2027 bus shuttles and campus parking will open soon.",
+      "id": "nac7b75018d"
     },
     {
       "kind": "deadline",

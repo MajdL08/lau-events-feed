@@ -1,18 +1,8 @@
 {
   "source": "lau-mail-robot",
   "version": 1,
-  "generatedAt": "2026-12-02T15:58:40+00:00",
+  "generatedAt": "2026-12-03T00:58:41+00:00",
   "items": [
-    {
-      "kind": "event",
-      "org": "School of Engineering",
-      "title": "SOE News | LAU Engineering Student Places Third at the International Microelectronics Olympiad",
-      "date": "2026-12-01",
-      "expires": "2026-12-02",
-      "mailDate": "2026-12-01",
-      "body": "LAU | SCHOOL OF ENGINEERING\n\n| Latest SOE News |\n\nDecember 1, 2026\n\nLAU Engineering Student Places Third at the International Microelectronics Olympiad\n\n| Read the article → |\n\n| |\n\nLebanese American University · School of Engineering",
-      "id": "n2e457c7484"
-    },
     {
       "kind": "event",
       "org": "School of Engineering",

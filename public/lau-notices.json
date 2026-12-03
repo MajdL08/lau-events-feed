@@ -1,7 +1,7 @@
 {
   "source": "lau-mail-robot",
   "version": 1,
-  "generatedAt": "2026-12-03T10:59:47+00:00",
+  "generatedAt": "2026-12-03T14:58:51+00:00",
   "items": [
     {
       "kind": "event",
@@ -67,6 +67,19 @@
       "body": "Dear students,\n\nLooking to spend your summer 2027 abroad? Join one of the exciting summer programs at two of our partner universities in South Korea!\n\n## 1.\nChung-Ang University (Seoul)\n\nInternational Summer Program (ISP): Students can explore Korean culture, K-Pop,\n entertainment, and photography through academic courses, special lectures with industry professionals, and cultural activities such as K-Pop dance, Hanbok experiences, and visits to popular attractions.\n\nProgram Options:\n\n-\n Session 1: June 24 – July 20, 2027 (4 weeks, up to 6 credits).\n-\n Session 2: August 3 – August 20, 2027 (3 weeks, up to 4 credits).\n\n## 2. Dankook University (Yongin)\n\nAcademic Program:\nA four-week program offering students the opportunity to take one or two academic courses taught by international and Dankook professors and earn transferable credits. Students can also participate in cultural activities and excursions,\n including K-Pop dance, Taekwondo, and Temple Stay.\n\n-\nProgram dates: July 5 – July 31, 2027.\n-\nCourses: Up to two academic courses.\n\nKorean Immersion Program\nAn opportunity to develop Korean language skills through intensive language classes and cultural activities, while interacting with local Dankook students.\n\n-\nProgram dates: August 2 – August 20, 2027.\n-\nLanguage classes: Beginner, Intermediate, and Advanced.\n-\nAcademic credits: 3 credits.\n\n---\n\n## 📝 How to Apply\n\nStudents interested in either opportunity must apply through the ISP Office. To learn about our study abroad program and the application process, visit our webpage\nHERE. Selected students will subsequently be nominated by LAU and guided through the host university's application procedures.\n\nApplication Deadline: January 30, 2027\n\nDo not miss out!\n\nInternational Services and Programs Office (ISP)\n\nOffice: +961 1 786456  Ext. 3400, 1291",
       "blurb": "Looking to spend your summer 2027 abroad?",
       "id": "n2aa93162ec"
+    },
+    {
+      "kind": "notice",
+      "org": "School of Arts & Sciences",
+      "title": "Student Production - Gaitana Kafrouni",
+      "body": "Office of the Dean\n\nSchool of Arts & Sciences\n\nOffice:  +961 1 786456 ext. 1105/2333\n\nBeirut   |   Byblos   |   New\n York\n\nf\n\nin\n\nx\n\nig",
+      "expires": "2026-12-24",
+      "mailDate": "2026-12-03",
+      "link": {
+        "label": "More details",
+        "url": "http://sas.lau.edu.lb/?utm_source=lau_email&utm_medium=email&utm_campaign=EmailSig2018"
+      },
+      "id": "n4379c7896c"
     },
     {
       "kind": "notice",

@@ -2,8 +2,8 @@
   "source": "hospitality-byblos",
   "kind": "cafeteria-menu",
   "title": "57 Plat Du Jour — LAU Byblos Cafeteria",
-  "fetchedAt": "2026-11-28T15:10:36+00:00",
-  "weekOf": "2026-11-30",
+  "fetchedAt": "2026-12-05T15:04:11+00:00",
+  "weekOf": "2026-12-07",
   "currency": "LBP",
   "hours": {
     "main": "Tue–Fri 7:30 AM–7:00 PM",
@@ -12,71 +12,71 @@
   },
   "days": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "weekday": "Monday",
       "dishes": [
         {
-          "name": "Chicken Mouloukhiyye",
-          "price": 680000
+          "name": "Beef, Potatoes & Rice",
+          "price": 770000
         },
         {
-          "name": "Beef Schnitzel French Fries & Coleslaw",
-          "price": 770000
+          "name": "Chicken Nouille",
+          "price": 680000
         }
       ]
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "weekday": "Tuesday",
       "dishes": [
         {
-          "name": "Kebbeh Labnieh",
-          "price": 770000
+          "name": "Sbenegh W Riz",
+          "price": 680000
         },
         {
-          "name": "Thai Chicken Noodles",
+          "name": "Chicken Souvlaki With Potatoes & Veggies",
           "price": 680000
         }
       ]
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "weekday": "Wednesday",
       "dishes": [
         {
-          "name": "Beef Stroganoff",
-          "price": 770000
+          "name": "Chicken Biryani With Rice",
+          "price": 680000
         },
         {
-          "name": "Tortellini Chicken Alfredo",
+          "name": "Shrimp Pasta Red Sauce",
           "price": 680000
         }
       ]
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "weekday": "Thursday",
       "dishes": [
         {
-          "name": "Beef Fajitas",
-          "price": 770000
+          "name": "Chicken Grain Mustard Potatoes & Veggies",
+          "price": 680000
         },
         {
-          "name": "Chicken Gypsy Sauce Potatoes & Veggies",
-          "price": 680000
+          "name": "Red Beans With Meat & Rice",
+          "price": 770000
         }
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "weekday": "Friday",
       "dishes": [
         {
-          "name": "Siyadiyeh",
+          "name": "Chicken Asparagus With Rice",
           "price": 680000
         },
         {
-          "name": "Chicken Freekeh",
+          "name": "Fish Harra With Potatoes & Veggies",
           "price": 680000
         }
       ]

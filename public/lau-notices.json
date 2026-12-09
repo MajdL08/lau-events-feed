@@ -1,7 +1,7 @@
 {
   "source": "lau-mail-robot",
   "version": 1,
-  "generatedAt": "2026-12-09T10:00:24+00:00",
+  "generatedAt": "2026-12-09T13:59:39+00:00",
   "items": [
     {
       "kind": "deadline",
@@ -51,9 +51,9 @@
       "kind": "notice",
       "org": "LAU Libraries",
       "title": "Updated Library Schedule",
-      "body": "Dear Library Patrons,\n\nIn light of the current situation, please note the following adjustments to today's library hours to ensure we continue supporting your needs:\n\n- RNL: Open until 8:00 PM.\n- JGJL: Open until 10:00 PM.\n- HSL: Regular hours, closing at 4:30 PM.\n\nPlease visit the\nLibrary homepage regularly for the latest updates on our daily operating hours, as schedules may be adjusted based on the prevailing circumstances.",
-      "expires": "2026-12-25",
-      "mailDate": "2026-12-04",
+      "body": "Dear Library Patrons,\n\nIn light of the current situation, please note the following adjustments to\ntoday's library hours to ensure we continue supporting your needs:\n\n- RNL: Open until 10:00 PM.\n- JGJL: Open until 10:00 PM.\n- HSL: Regular hours, closing at 4:30 PM.\n\nPlease visit the\nLibrary homepage regularly for the latest updates on our daily operating hours, as schedules may be adjusted based on the prevailing circumstances.",
+      "expires": "2026-12-30",
+      "mailDate": "2026-12-09",
       "link": {
         "label": "More details",
         "url": "https://libraries.lau.edu.lb/index.php"

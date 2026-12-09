@@ -1,8 +1,19 @@
 {
   "source": "lau-mail-robot",
   "version": 1,
-  "generatedAt": "2026-12-09T13:59:39+00:00",
+  "generatedAt": "2026-12-09T19:59:04+00:00",
   "items": [
+    {
+      "kind": "event",
+      "org": "Dean of Students",
+      "title": "University Operations for December 10",
+      "date": "2026-12-10",
+      "expires": "2026-12-11",
+      "mailDate": "2026-12-09",
+      "body": "Dear Students,\n\nAs you know, the university had to close today because of the situation and road closures. We understand how unsettling this has been, especially in the middle of the exam period.\n\nToday's exams: The Registrar is rescheduling all exams that were planned for today. The new date will be announced very soon.\n\nTomorrow's exams: At this time, please plan for a regular exam day tomorrow, with exams held as scheduled.\n\nWe are monitoring the situation closely and will continue to review it late this evening and early tomorrow morning. If road conditions make it unsafe to reach campus, we will let you know before exams begin. We understand that many of you commute long distances,\n and we regret the short notice. Because conditions may change overnight, any further guidance will be sent before 8:00 a.m. We kindly ask that you check your university email before leaving home tomorrow.\n\nYour safety and your ability to reach campus remain our highest priorities. We also know that many of you are eager to complete your semester, and we continue to exert every effort to keep exams on track.",
+      "blurb": "As you know, the university had to close today because of the situation and road closures.",
+      "id": "nf53574cce7"
+    },
     {
       "kind": "deadline",
       "org": "Dean of Students",

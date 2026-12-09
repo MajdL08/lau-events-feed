@@ -1,7 +1,7 @@
 {
   "source": "lau-mail-robot",
   "version": 1,
-  "generatedAt": "2026-12-07T23:59:20+00:00",
+  "generatedAt": "2026-12-09T10:00:24+00:00",
   "items": [
     {
       "kind": "deadline",
@@ -26,6 +26,15 @@
       "blurb": "One semester in the US (Aug 2027 or Jan 2028) for STEM students — fully funded: airfare, housing, meals and insurance included. Apply by Jan 11, 2027.",
       "body": "Dear students,\n\nWe are pleased to inform you that the U.S. Embassy in Beirut has announced the\n2027-2028 Global Undergraduate Exchange program. This is a one academic semester program in the United States for students between 18 and 25 years. Students will enroll in a full-time,\nnon-degree, undergraduate course work in addition to engaging in cultural activities and community service.\n\nThe program will start in either August 2027 or January 2028 and the\ndeadline to apply is: January 11, 2027.\n\nThis year, the program is exclusively open for students in the following fields: aerospace, agriculture, artificial/super intelligence, business and entrepreneurship,\n computer science, cybersecurity, data science and statistics, economics, geology and earth science (including critical minerals and mining), information science, manufacturing, maritime industries, materials science, robotics and automation, semiconductors,\n STEM (Science, Technology, Engineering, and Mathematics), and supply chain management.\n\nProgram information and application instructions/link are available\nhere.\n\nFor inquiries, students can email\n BeirutPD@state.gov with Global Ugrad Program in the subject line.\n\nAs with all U.S. Embassy-sponsored programs, the U.S. Government pays for all major expenses, including roundtrip airfare, shared accommodation during the\n program, meals and health insurance.\n\nDo not miss out!\n\nInternational Services and Programs Office (ISP)\n\nOffice: +961 1 786456  Ext. 3400, 1291\n\nLebanese American University",
       "id": "n1ee8984400"
+    },
+    {
+      "kind": "event",
+      "org": "School of Engineering",
+      "title": "$6000 in prizes | Zero-In Registration form | Register by January 29",
+      "date": "2027-01-29",
+      "expires": "2027-01-30",
+      "mailDate": "2026-12-09",
+      "id": "n56068951fa"
     },
     {
       "kind": "event",

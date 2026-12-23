@@ -2,84 +2,48 @@
   "source": "hospitality-byblos",
   "kind": "cafeteria-menu",
   "title": "57 Plat Du Jour — LAU Byblos Cafeteria",
-  "fetchedAt": "2026-12-05T15:04:11+00:00",
-  "weekOf": "2026-12-07",
+  "fetchedAt": "2026-12-19T13:00:08+00:00",
+  "weekOf": "2026-12-21",
   "currency": "LBP",
   "hours": {
-    "main": "Tue–Fri 7:30 AM–7:00 PM",
-    "cyber": "Tue–Fri 7:30 AM–5:00 PM",
+    "main": "Mon–Wed 7:30 AM–5:00 PM",
+    "cyber": "Mon–Wed 7:30 AM–5:00 PM",
     "deliveryExt": "2145"
   },
   "days": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-21",
       "weekday": "Monday",
       "dishes": [
         {
-          "name": "Beef, Potatoes & Rice",
+          "name": "Beef Cordon Bleu French Fries & Coleslaw",
           "price": 770000
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "Tuesday",
+      "dishes": [
+        {
+          "name": "Kebbeh Bil Sayniyeh With Yogurt",
+          "price": 770000
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "Wednesday",
+      "dishes": [
         {
           "name": "Chicken Nouille",
           "price": 680000
         }
       ]
-    },
-    {
-      "date": "2026-12-08",
-      "weekday": "Tuesday",
-      "dishes": [
-        {
-          "name": "Sbenegh W Riz",
-          "price": 680000
-        },
-        {
-          "name": "Chicken Souvlaki With Potatoes & Veggies",
-          "price": 680000
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "weekday": "Wednesday",
-      "dishes": [
-        {
-          "name": "Chicken Biryani With Rice",
-          "price": 680000
-        },
-        {
-          "name": "Shrimp Pasta Red Sauce",
-          "price": 680000
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "weekday": "Thursday",
-      "dishes": [
-        {
-          "name": "Chicken Grain Mustard Potatoes & Veggies",
-          "price": 680000
-        },
-        {
-          "name": "Red Beans With Meat & Rice",
-          "price": 770000
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "weekday": "Friday",
-      "dishes": [
-        {
-          "name": "Chicken Asparagus With Rice",
-          "price": 680000
-        },
-        {
-          "name": "Fish Harra With Potatoes & Veggies",
-          "price": 680000
-        }
-      ]
     }
+  ],
+  "holidays": [
+    "2026-12-24",
+    "2026-12-25"
   ]
 }

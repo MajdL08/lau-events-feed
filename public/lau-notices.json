@@ -1,18 +1,8 @@
 {
   "source": "lau-mail-robot",
   "version": 1,
-  "generatedAt": "2026-12-24T23:58:40+00:00",
+  "generatedAt": "2026-12-25T00:58:43+00:00",
   "items": [
-    {
-      "kind": "event",
-      "org": "School of Engineering",
-      "title": "SOE News | LAU Engineers Take On Fire in Space at NASA Hackathon",
-      "date": "2026-12-23",
-      "expires": "2026-12-24",
-      "mailDate": "2026-12-23",
-      "body": "LAU | SCHOOL OF ENGINEERING\n\n| Latest SOE News |\n\nDecember 23, 2026\n\nLAU Engineers Take On Fire in Space at NASA Hackathon\n\n| Read the article → |\n\n| |\n\nLebanese American University · School of Engineering",
-      "id": "nca32e82958"
-    },
     {
       "kind": "event",
       "org": "LAU Career Services",
